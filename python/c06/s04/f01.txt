@@ -1,0 +1,65 @@
+Error Handling Quiz
+
+1.What will be the output of this code?
+try:
+  print(22 / 0)
+except ZeroDivisionError:
+  print("You can't divide by zero!")
+0
+You can't divide by zero! (Correct)
+22
+10
+
+2. Which module of the Python standard library lets you debug your code in an interactive way?
+pdb (Correct)
+abc
+debugpy
+numpy
+
+3. Which exception does Python raise when you try to use a method or attribute that does not exist for that type?
+SyntaxBug
+AttributeBug
+SyntaxError (Correct)
+AttributeError
+
+4. Which Python function can you insert around various points in your code so you can see the values of variables while debugging?
+console()
+print() (Correct)
+log()
+len()
+
+5. Which statement lets you manually raise an exception?
+throw
+if
+raise (Correct)
+from
+
+6. Which error will the code print("Hello world" raise in your Python code?
+It would not raise any error.
+SyntaxError (Correct)
+NameError
+ValueError
+
+7. What does try...except let you do in Python?
+It lets you write mathematical expressions.
+It speeds up testing.
+It provides a way to test your code interactively.
+It lets you execute a block of code that might raise an exception. (Correct)
+
+8. Which object lets you access the exception itself for better debugging and direct printing of the error message?
+BugFinder Object
+Traceback Object
+Exception Object (Correct)
+Debugger Object
+
+9. Which of the following optional clauses can be added to a try...except statement?
+else and finally (Correct)
+else and elif
+elif and if
+if and else
+
+10. Which block of a try statement runs whether an error occurs or not?
+except
+finally (Correct)
+try
+else
