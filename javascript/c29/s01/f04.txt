@@ -7,8 +7,8 @@ In this code, we're making a GET request to https://api.example.com/data. If the
 fetch('https://api.example.com/data')
   .then(response => response.json())
   .then(data => console.log(data))
-In this code, fetch() returns a promise that resolves to a Response object. The first .then() handler calls response.json(), which returns another promise that resolves to the JavaScript value parsed from the JSON response body. The second .then() handler logs that value. In a prior lesson, you learned that a Promise is an object that represents the eventual completion (or failure) of an asynchronous process and its value.
-The value of a promise is not known when the promise is created. It’s only known when the asynchronous process is completed. When we chain the two .then handlers to the fetch call, this is something called promise chaining which will be taught in the next lesson.
+In this code, fetch() returns a promise that resolves to a Response object. The first .then() handler calls response.json(), which returns another promise that resolves to the JavaScript value parsed from the JSON response body. The second .then() handler logs that value. You learned that a Promise is an object that represents the eventual completion (or failure) of an asynchronous process and its value.
+The value of a promise is not known when the promise is created. It’s only known when the asynchronous process is completed. When we chain the two .then handlers to the fetch call, this is something called promise chaining.
 So far we have been retrieving resources from a server. 
 
 The POST method is used to send data to a server to create a resource. Here’s an example of a POST method which is used to create a resource on the server:
