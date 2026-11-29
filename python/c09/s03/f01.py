@@ -18,11 +18,11 @@
 # For the health property:
 # 
 # Define a getter that returns the current health.
-# Define a setter that limits health to the range 0–100: store 0 for negative values, 100 for values above 100, and the given value otherwise.
+# Define a setter that limits health to the range 0-100: store 0 for negative values, 100 for values above 100, and the given value otherwise.
 # For the mana property:
 # 
 # Define a getter that returns the current mana.
-# Define a setter that limits mana to the range 0–50: store 0 for negative values, 50 for values above 50, and the given value otherwise.
+# Define a setter that limits mana to the range 0-50: store 0 for negative values, 50 for values above 50, and the given value otherwise.
 # Create a getter for level to return the character's current level.
 # 
 # Define a method named level_up that takes no caller-supplied arguments and:
