@@ -1,6 +1,6 @@
 What Are Arrow Functions, and How Do They Work?
 
-In the previous lesson, you learned how to work with functions, which are reusable pieces of code that help make your code more modular, easier to maintain, and more efficient. All previous examples used the regular function syntax, like this:
+You learned how to work with functions, which are reusable pieces of code that help make your code more modular, easier to maintain, and more efficient. All previous examples used the regular function syntax, like this:
 function greetings(name) {
   console.log("Hello, " + name + "!");
 }
