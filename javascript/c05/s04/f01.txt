@@ -17,7 +17,7 @@ As you can see, JSON uses key-value pairs to store information and each pair is 
 To access data from a JSON object, you can either use dot or bracket notation. In this example, we are using dot notation to access the age from the JSON object:
 import data from "./example.json" with { type: "json" };
 console.log(data.age);
-This particular example is using what is known as an import statement, which imports the JSON object into this file so we have access to it. You will learn more about the import statement in a future lesson.
+This particular example is using what is known as an import statement, which imports the JSON object into this file so we have access to it.
 You can also use bracket notation to access information from JSON objects. Here is an example of accessing the list of courses array:
 import data from "./example.json" with { type: "json" };
 console.log(data["list of courses"]);
