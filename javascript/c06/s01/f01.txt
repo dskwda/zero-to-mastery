@@ -3,7 +3,7 @@ How Do Loops and Iteration Work in JavaScript?
 Loops in programming are used to repeat a block of code multiple times.
 
 The for Loop Syntax
-In JavaScript, there are several types of loops that you can use. In this lesson, we will cover the for loop. Here is the basic syntax for a for loop:
+In JavaScript, there are several types of loops that you can use. We will cover the for loop. Here is the basic syntax for a for loop:
 for (initialization; condition; increment or decrement) {
   // code block to be executed
 }
