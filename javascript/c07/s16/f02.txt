@@ -1,6 +1,6 @@
 What are Rest Parameters and How Do They Differ from the arguments Object?
 
-In the previous lesson, you learned how to work with the arguments object which is an array-like object containing the values of the arguments passed into the function.
+You learned how to work with the arguments object which is an array-like object containing the values of the arguments passed into the function.
 function logArgs() {
   for (const arg of arguments) {
     console.log(arg);
