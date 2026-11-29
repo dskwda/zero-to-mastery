@@ -1,5 +1,5 @@
 # Step 11
-# As you learned in a previous lesson, functions can have parameters, which are variables that can be referenced within the function. Here's a sum function with two parameters, num1 and num2.
+# Functions can have parameters, which are variables that can be referenced within the function. Here's a sum function with two parameters, num1 and num2.
 # 
 # def sum(num1, num2):
 #     print(num1 + num2)
