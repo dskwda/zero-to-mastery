@@ -116,7 +116,7 @@ Example Code
 numbers = [1, 2, 3, 4, 5, 6]
 numbers[1::2] # [2, 4, 6]
 The first even number is at index 1, so that will be the start index. Since we want to go through the end of the list, then we omit the end index. Lastly, we specify 2 for the optional step interval so it will only increment by 2 instead of the default 1.
-Lists are a useful and flexible data structure that you will use a lot in your Python programs. In the next lesson, you will learn about common methods that you can use with lists.
+Lists are a useful and flexible data structure that you will use a lot in your Python programs.
 
 Questions
 
