@@ -1,7 +1,7 @@
 # Step 3
 # In this workshop, you are going to build a Caesar cipher. A Caesar cipher encrypts text by replacing each letter of the plaintext with a letter a fixed number of positions later in the alphabet. For example, with a shift of 5, a would be replaced by f, b by g and so on.
 # 
-# To implement this cipher, you'll need to create a new version of your alphabet that starts at the position indicated by the shift. As you learned in a previous lesson, you can extract part of a string using string slicing:
+# To implement this cipher, you'll need to create a new version of your alphabet that starts at the position indicated by the shift. You can extract part of a string using string slicing:
 # 
 # fcc = 'freeCodeCamp'
 # print(fcc[8:]) # Camp
