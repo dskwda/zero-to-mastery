@@ -57,7 +57,7 @@ console.log(Object.hasOwn(settings, "fontSize")); // true (value is 0, but exist
 console.log(Object.hasOwn(settings, "theme"));    // false (property was never added)
 // Using if() directly is unsafe for falsy values!
 if (settings.darkMode) {
-  console.log("Dark mode on"); // Does NOT print — misleading!
+  console.log("Dark mode on"); // Does NOT print - misleading!
 }
 // Object.hasOwn() is the safe way
 if (Object.hasOwn(settings, "darkMode")) {
