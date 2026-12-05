@@ -1,4 +1,4 @@
-JavaScript v9 — Detailed Table of Contents
+JavaScript v9 - Detailed Table of Contents
 Chapter 1. Variables and Strings
 1. Lecture: Introduction to JavaScript
 2. Lecture: Introduction to Strings
