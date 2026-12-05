@@ -1,9 +1,9 @@
 /*
 Build a Pyramid Generator
+
 Objective: Fulfill the user stories below and get all the tests to pass to complete the lab.
 
 User Stories:
-
 You should have a function named pyramid that takes three arguments.
 The first argument should be a string representing the pattern character to repeat in your pyramid.
 The second argument should be an integer representing the number of rows in the pyramid.
@@ -18,4 +18,10 @@ For example, calling pyramid("o", 4, false) should give this output:
   ooo
  ooooo
 ooooooo
+
+Tests:
+1. You should have a function named pyramid.
+2. Your pyramid function should have three parameters.
+3. pyramid("o", 4, false) should return "\n   o\n  ooo\n ooooo\nooooooo\n".
+4. pyramid("p", 5, true) should return "\nppppppppp\n ppppppp\n  ppppp\n   ppp\n    p\n".
 */
