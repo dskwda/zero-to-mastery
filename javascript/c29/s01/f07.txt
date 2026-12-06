@@ -12,7 +12,7 @@ Now, let's talk about the JavaScript runtime. The JavaScript runtime is the envi
 
 While the core JavaScript language handles things like variables, loops, and functions, the runtime provides extra tools that allow JavaScript to interact with things outside of the language itself, like the DOM (for web pages) or the Fetch API (for making network requests).
 
-In short, the runtime is what allows JavaScript to do more than just basic programming tasks – like interacting with web pages or handling time-based actions – by providing these extra features beyond the language itself.
+In short, the runtime is what allows JavaScript to do more than just basic programming tasks - like interacting with web pages or handling time-based actions - by providing these extra features beyond the language itself.
 
 Questions
 
