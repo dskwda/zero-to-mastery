@@ -1,0 +1,121 @@
+Data Structures Quiz
+
+1. What does Big O notation describe in algorithm analysis?
+The percentage of code lines executed during a run.
+The exact runtime in seconds for a specific computer.
+How readable the code is to other developers.
+How the time or space grows relative to input size (an upper bound). (Correct)
+
+2. When starting an algorithmic challenge, what is the best first step?
+Optimize for performance before you understand the problem.
+Begin coding immediately to gain momentum.
+Clarify the problem and constraints with examples and edge cases. (Correct)
+Write unit tests only after finishing the solution.
+
+3. What is the key difference between dynamic arrays and static arrays?
+Dynamic arrays can grow or shrink by resizing; static arrays have a fixed size. (Correct)
+Dynamic arrays store values of different types; static arrays cannot.
+Dynamic arrays are faster than static arrays for every operation.
+Static arrays allow duplicate values; dynamic arrays do not.
+
+4. What is the time complexity of appending an element to the end of a dynamic array when no resizing is needed?
+O(log n)
+O(1) (Correct)
+O(n log n)
+O(n)
+
+5. Why does accessing the k-th element by index in a singly linked list take O(n) time?
+Nodes are stored contiguously, so shifting is required.
+You must traverse from the head node to the k-th node one by one. (Correct)
+The list must be resized before any access.
+The index is hashed and looked up in a table.
+
+6. Which feature does a doubly linked list have that a singly linked list does not?
+A built-in array buffer for faster iteration.
+Random access to any index in O(1) time.
+Automatic maintenance of the list length as a constant.
+Pointers to both next and previous nodes enabling backward traversal. (Correct)
+
+7. Which of the following best describes a stack?
+Last In, First Out (LIFO) with push and pop at the top. (Correct)
+A structure where any element can be removed in O(1) time.
+A circular buffer with constant-time random access.
+First In, First Out (FIFO) with removals at the front.
+
+8. Which operation removes the element at the front of a queue?
+peek
+dequeue (Correct)
+push
+pop
+
+9. What are edge cases in algorithm design?
+Invalid inputs that should never be considered during testing.
+Specific, valid inputs at the boundaries of what an algorithm should handle. (Correct)
+Inputs generated randomly to measure an algorithm's performance.
+Inputs that always cause runtime errors during program execution.
+
+10. What is the head node in a singly linked list?
+The first node in the list, usually the only directly accessible node. (Correct)
+The node located in the middle of the list.
+The node with the largest value in the list.
+The most recently added node in the list.
+
+11. In a dynamic array, what is the worst-case time complexity of inserting an element at index i (not at the end)?
+O(1) amortized
+O(1)
+O(n) (Correct)
+O(log n)
+
+12. What is the time complexity of inserting a new node at the head of a singly linked list?
+O(log n)
+O(n)
+O(1) (Correct)
+O(n log n)
+
+13. Which operation returns the top element of a stack without removing it?
+push
+pop
+Insert at bottom.
+peek (Correct)
+
+14. Which of the following best describes a queue?
+Last In, First Out (LIFO) with removals at the top.
+First In, First Out (FIFO) with enqueue at the back and dequeue at the front. (Correct)
+Random access to any index in O(1) time.
+Elements are always kept in sorted order automatically.
+
+15. What is a high-level description of algorithm logic that is language-independent called?
+Pseudocode (Correct)
+Syntax
+Machine code
+Debugger
+
+16. What is one of the things you should do to understand a problem?
+Start coding immediately.
+Read the problem statement multiple times. (Correct)
+Skip directly to optimization.
+Ignore edge cases.
+
+17. Which two components should you identify when solving a problem?
+The input and the expected output. (Correct)
+The programming language and the IDE.
+The variable names and other identifiers.
+The color scheme and code formatting.
+
+18. Which time complexity grows faster than O(n log n) as n becomes large?
+O(1)
+O(n^2) (Correct)
+O(n)
+O(log n)
+
+19. After implementing a brute-force solution, what is a good next step?
+Micro-optimize constant factors before measuring.
+Analyze its time/space complexity and optimize identified bottlenecks. (Correct)
+Discard tests and rewrite the solution from scratch.
+Avoid considering edge cases to keep the code simple.
+
+20. What does space complexity measure?
+The length of a program in lines of code.
+How many CPU cores a program uses.
+How long a program takes to compile.
+How memory usage grows relative to input size. (Correct)
