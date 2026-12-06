@@ -1,8 +1,8 @@
 # Build a Planet Class
+# 
 # Objective: Fulfill the user stories below and get all the tests to pass to complete the lab.
 # 
 # User Stories:
-# 
 # You should create a class named Planet.
 # The Planet class should have an __init__ method that:
 # Has four parameters: self, name, planet_type, and star.
@@ -14,23 +14,25 @@
 # You should create three instances of the Planet class named planet_1, planet_2, and planet_3.
 # You should print each planet object in its own print() call to see the __str__ method output.
 # You should call the orbit method on each planet object directly inside its own print() call to print the result.
+# 
 # Tests:
-# Waiting:1. You should create a class named Planet.
-# Waiting:2. The Planet class should have an __init__ method.
-# Waiting:3. The __init__ method should have four parameters: self, name, planet_type, and star, in this order.
-# Waiting:4. The __init__ method should raise a TypeError with the message name, planet type, and star must be strings if the first argument passed in is not a string type.
-# Waiting:5. The __init__ method should raise a TypeError with the message name, planet type, and star must be strings if the second argument passed in is not a string type.
-# Waiting:6. The __init__ method should raise a TypeError with the message name, planet type, and star must be strings if the third argument passed in is not a string type.
-# Waiting:7. The __init__ method should raise a ValueError with the message name, planet_type, and star must be non-empty strings if the first argument passed in is an empty string.
-# Waiting:8. The __init__ method should raise a ValueError with the message name, planet_type, and star must be non-empty strings if the second argument passed in is an empty string.
-# Waiting:9. The __init__ method should raise a ValueError with the message name, planet_type, and star must be non-empty strings if the third argument passed in is an empty string.
-# Waiting:10. You should assign name to self.name in the __init__ method.
-# Waiting:11. You should assign planet_type to self.planet_type in the __init__ method.
-# Waiting:12. You should assign star to self.star in the __init__ method.
-# Waiting:13. The Planet class should have an orbit method.
-# Waiting:14. The orbit method should return a string in the format {name} is orbiting around {star}....
-# Waiting:15. The Planet class should have a __str__ method.
-# Waiting:16. The __str__ method should return a string in the format Planet: {name} | Type: {planet_type} | Star: {star}.
-# Waiting:17. You should create three instances of the Planet class named planet_1, planet_2, and planet_3.
-# Waiting:18. You should print each planet object in its own print() call to see the __str__ method output.
-# Waiting:19. You should call the orbit method on each planet object directly inside its own print() call to print the result.
+# 1. You should create a class named Planet.
+# 2. The Planet class should have an __init__ method.
+# 3. The __init__ method should have four parameters: self, name, planet_type, and star, in this order.
+# 4. The __init__ method should raise a TypeError with the message name, planet type, and star must be strings if the first argument passed in is not a string type.
+# 5. The __init__ method should raise a TypeError with the message name, planet type, and star must be strings if the second argument passed in is not a string type.
+# 6. The __init__ method should raise a TypeError with the message name, planet type, and star must be strings if the third argument passed in is not a string type.
+# 7. The __init__ method should raise a ValueError with the message name, planet_type, and star must be non-empty strings if the first argument passed in is an empty string.
+# 8. The __init__ method should raise a ValueError with the message name, planet_type, and star must be non-empty strings if the second argument passed in is an empty string.
+# 9. The __init__ method should raise a ValueError with the message name, planet_type, and star must be non-empty strings if the third argument passed in is an empty string.
+# 10. You should assign name to self.name in the __init__ method.
+# 11. You should assign planet_type to self.planet_type in the __init__ method.
+# 12. You should assign star to self.star in the __init__ method.
+# 13. The Planet class should have an orbit method.
+# 14. The orbit method should return a string in the format {name} is orbiting around {star}....
+# 15. The Planet class should have a __str__ method.
+# 16. The __str__ method should return a string in the format Planet: {name} | Type: {planet_type} | Star: {star}.
+# 17. You should create three instances of the Planet class named planet_1, planet_2, and planet_3.
+# 18. You should print each planet object in its own print() call to see the __str__ method output.
+# 19. You should call the orbit method on each planet object directly inside its own print() call to print the result.
+# 
