@@ -1,5 +1,4 @@
 JavaScript Comparisons and Conditionals Quiz
-To pass the quiz, you must correctly answer at least 9 of the 10 questions below.
 
 1. What's the result of the expression undefined > 0?
 undefined
