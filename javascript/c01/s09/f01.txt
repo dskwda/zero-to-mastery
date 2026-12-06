@@ -1,5 +1,4 @@
 JavaScript Variables and Data Types Quiz
-To pass the quiz, you must correctly answer at least 18 of the 20 questions below.
 
 1. Which of the following best describes JavaScript?
 A programming language used for web development. (Correct)
