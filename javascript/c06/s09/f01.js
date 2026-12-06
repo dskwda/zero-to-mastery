@@ -13,7 +13,7 @@ If the name passed to the function does not match any contacts in the contacts a
 If the property does not exist on a found contact, then the function should return "No such property".
 
 Tests:
-1. The contacts array should still be present in the global scope. Reset the lesson to recover it if you deleted it.
+1. The contacts array should still be present in the global scope.
 2. You should have a function named lookUpProfile with two parameters.
 3. lookUpProfile("Kristian", "lastName") should return a string.
 4. lookUpProfile("Kristian", "lastName") should return the string Vos
