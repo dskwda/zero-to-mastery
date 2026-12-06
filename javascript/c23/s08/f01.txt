@@ -1,0 +1,112 @@
+Recursion Quiz
+
+1. What is recursion in programming?
+A process in which a function calls itself. (Correct)
+A method of sorting arrays.
+A function that returns undefined.
+A loop that never ends.
+
+2. Which of the following is an example of recursion?
+function factorial(n) {
+  if (n === 0 || n === 1) {
+    return 1;
+  }
+  return n * factorial(n - 1);
+} (Correct)
+function factorial(n) {
+  const arr = Array(n).fill().map((_, i) => i + 1);
+  return arr.reduce((acc, curr) => acc * curr, 1);
+}
+function factorial(n) {
+  let result = 1;
+  while (n > 0) {
+    result = result * n;
+    n--;
+  }
+  return result;
+}
+function factorial(n) {
+  let result = 1;
+  for (let i = n; i > 0; i--) {
+    result *= i;
+  }
+  return result;
+}
+
+3. What will the following function return?
+function sum(n) {
+  if (n === 0) return 0;
+  return n + sum(n - 1);
+}
+sum(3);
+3
+1
+0
+6 (Correct)
+
+4. How many times will the mystery function be called?
+function mystery(n) {
+  if (n <= 1) return 1;
+  return mystery(n - 2);
+}
+mystery(5);
+4
+3 (Correct)
+5
+2
+
+5. Which of the following is true about recursion?
+It should only be used for the Fibonacci sequence.
+It should never have a base case.
+It should only be used for factorials.
+It should always have a base case. (Correct)
+
+6. Which of the following options would be an appropriate base case for the given example?
+function countDownToZero(number) {
+  // Base case goes here.
+  console.log(number);
+  countDownToZero(number - 1);
+}
+if (number !== 0) {
+  return;
+}
+if (number > 0) {
+  return;
+}
+if (number < 0) {
+  return;
+} (Correct)
+if (number === 0) {
+  return;
+}
+
+7. Why must recursion have a base case?
+To provide a way for the function to break out of its recursive calls and prevent infinite loops. (Correct)
+To ensure all recursive calls are executed in the correct order and a RecursionError is not thrown.
+To reduce the number of function calls.
+To ensure the function always has a return value.
+
+8. What will this recursive function do?
+function repeatString(str) {
+  return str + repeatString(str);
+}
+Return undefined.
+Cause a stack overflow. (Correct)
+Return the string twice.
+Create an empty string.
+
+9. What is a call stack?
+A list of function calls that have been executed.
+A list of values that were returned by a function.
+A data structure that keeps track of function calls and their execution order. (Correct)
+A special function used to call a function exactly three times.
+
+10. What does this recursive function do?
+function changeString(str) {
+  if (str === "") return "";
+  return changeString(str.slice(1)) + str[0];
+}
+Removes spaces.
+Removes vowels.
+Duplicates a string.
+Reverses a string. (Correct)
