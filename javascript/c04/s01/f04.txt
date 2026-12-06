@@ -7,7 +7,7 @@ In programming terms, each item in a one-dimensional array is accessed using a s
 let fruits = ["apple", "banana", "cherry", "date"];
 console.log(fruits[2]); // "cherry"
 Here, fruits is a one-dimensional array. You can think of it as a single row of fruit names. To access any fruit, you use one number (the index) inside square brackets.
-Now, let's move on to two-dimensional arrays. If a one-dimensional array is like a single row of lockers, a two-dimensional array is like a grid of lockers – multiple rows and columns. In programming, a two-dimensional array is essentially an array of arrays. It's used to represent data that has a natural grid-like structure, such as a chessboard, a spreadsheet, or pixels in an image.
+Now, let's move on to two-dimensional arrays. If a one-dimensional array is like a single row of lockers, a two-dimensional array is like a grid of lockers - multiple rows and columns. In programming, a two-dimensional array is essentially an array of arrays. It's used to represent data that has a natural grid-like structure, such as a chessboard, a spreadsheet, or pixels in an image.
 To access an element in a two-dimensional array, you need two indices: one for the row and one for the column.
 let chessboard = [
     ["R", "N", "B", "Q", "K", "B", "N", "R"],
