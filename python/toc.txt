@@ -1,4 +1,4 @@
-Python Certification – Complete Table of Contents
+Python Certification - Complete Table of Contents
 Chapter 1. Python Basics
 1. Lecture: Introduction to Python
 2. Lecture: Understanding Variables and Data Types
