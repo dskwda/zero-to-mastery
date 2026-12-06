@@ -12,7 +12,7 @@ console.log(result); // 105
 console.log(typeof result); // string
 You can see the same thing happened. JavaScript sees a string in '10' and a number in 5, so it converts the number to a string and concatenates them. This is known as type coercion. Type coercion is when a value from one data type is converted into another.
 
-Things get more interesting when you try to perform other arithmetic operations like subtraction, multiplication, or division with a string and number. In these cases, JavaScript tries to convert the string into a number before doing the math – another type coercion! Here's what happens:
+Things get more interesting when you try to perform other arithmetic operations like subtraction, multiplication, or division with a string and number. In these cases, JavaScript tries to convert the string into a number before doing the math - another type coercion! Here's what happens:
 const subtractionResult = '10' - 5;
 console.log(subtractionResult); // 5
 console.log(typeof subtractionResult); // number
