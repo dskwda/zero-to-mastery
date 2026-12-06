@@ -1,5 +1,4 @@
 JavaScript Strings Quiz
-To pass the quiz, you must correctly answer at least 18 of the 20 questions below.
 
 1. What is the return value for the includes() method?
 If the substring is found within the string, the method returns true. Otherwise, it returns an empty string.
